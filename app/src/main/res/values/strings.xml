@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SRK Modular</string>
+    <string name="offline_title">No Internet Connection</string>
+    <string name="offline_subtitle">Please check your Wi-Fi or mobile data and try again.</string>
+    <string name="retry">Try Again</string>
+    <string name="press_back_again">Press back again to exit</string>
+    <string name="downloading_file">Downloading %1$s…</string>
+    <string name="download_saved">Saved %1$s to Downloads</string>
+    <string name="download_failed">Could not save file</string>
+</resources>

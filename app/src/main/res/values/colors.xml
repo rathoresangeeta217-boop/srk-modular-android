@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="srk_navy">#0F172A</color>
+    <color name="srk_navy_surface">#1E293B</color>
+    <color name="srk_gold">#D4A14E</color>
+    <color name="srk_red">#C0392B</color>
+    <color name="srk_white">#FFFFFF</color>
+    <color name="srk_text_muted">#94A3B8</color>
+</resources>

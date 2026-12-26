@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.SRKModular" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/srk_gold</item>
+        <item name="colorOnPrimary">@color/srk_navy</item>
+        <item name="android:statusBarColor">@color/srk_navy</item>
+        <item name="android:navigationBarColor">@color/srk_navy</item>
+        <item name="android:windowBackground">@color/srk_navy</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+
+    <style name="Theme.SRKModular.Splash" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/srk_white</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/splash_logo</item>
+        <item name="postSplashScreenTheme">@style/Theme.SRKModular</item>
+    </style>
+</resources>
